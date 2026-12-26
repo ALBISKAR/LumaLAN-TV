@@ -90,6 +90,26 @@ public final class PublicPolicyChecks {
   flow.end();long third=flow.notice();flow.clear();check("U05",!flow.canHide(third));
   flow.restorePending(true);check("U06",flow.pending()&&!flow.begin());flow.end();check("U07",flow.begin());
   flow.end();long last=flow.notice();flow.close();check("U08",!flow.pending()&&!flow.canHide(last));
+  ReceiverLifecycle life=new ReceiverLifecycle();Object oldOwner=new Object(),newOwner=new Object();
+  check("V01",life.phase()==ReceiverLifecycle.Phase.STOPPED&&life.canStart()&&!life.canStop());
+  long old=life.requestStart();check("V02",old>0&&life.phase()==ReceiverLifecycle.Phase.STARTING&&!life.canStart()&&life.canStop()&&life.requestStart()==0);
+  check("V03",life.claim(old,oldOwner)&&!life.claim(old,newOwner)&&life.mayStart(old,oldOwner)&&!life.mayStart(old,newOwner));
+  check("V04",life.ready(old,oldOwner)&&life.phase()==ReceiverLifecycle.Phase.READY&&!life.ready(old,newOwner));
+  check("V05",life.requestStop()&&life.phase()==ReceiverLifecycle.Phase.STOPPING&&!life.canStart()&&!life.canStop()&&life.requestStart()==0);
+  check("V06",!life.ready(old,oldOwner)&&!life.finished(old,newOwner)&&life.beginShutdown(old,oldOwner));
+  check("V07",life.finished(old,oldOwner)&&life.canStart()&&life.phase()==ReceiverLifecycle.Phase.STOPPED);
+  long next=life.requestStart();check("V08",next>old&&!life.claim(old,oldOwner)&&life.claim(next,newOwner));
+  life.failed(old,oldOwner);check("V09",!life.beginShutdown(old,oldOwner)&&!life.finished(old,oldOwner)&&life.mayStart(next,newOwner)&&life.ready(next,newOwner));
+  life.failed(next,newOwner);check("V10",life.phase()==ReceiverLifecycle.Phase.FAILED&&!life.canStart()&&life.beginShutdown(next,newOwner)&&life.phase()==ReceiverLifecycle.Phase.FAILED);
+  check("V11",life.finished(next,newOwner)&&life.canStart()&&life.phase()==ReceiverLifecycle.Phase.FAILED);
+  long pending=life.requestStart();check("V12",life.requestStop()&&life.phase()==ReceiverLifecycle.Phase.STOPPED&&!life.claim(pending,oldOwner));
+  long fresh=life.requestStart();life.requestFailed(pending);check("V13",fresh>pending&&life.claim(fresh,oldOwner)&&life.requestStop()&&!life.mayStart(fresh,oldOwner)&&!life.ready(fresh,oldOwner)&&life.beginShutdown(fresh,oldOwner)&&life.finished(fresh,oldOwner));
+  long rejected=life.requestStart();life.requestFailed(rejected);check("V14",life.phase()==ReceiverLifecycle.Phase.FAILED&&life.canStart()&&!life.claim(rejected,newOwner));
+  long stopping=life.requestStart();check("V15",life.claim(stopping,newOwner)&&life.ready(stopping,newOwner)&&life.requestStopGeneration()==stopping&&!life.stopFailed(stopping-1));
+  check("V16",life.stopFailed(stopping)&&life.phase()==ReceiverLifecycle.Phase.FAILED&&!life.canStart()&&life.canStop());
+  check("V17",life.requestStopGeneration()==stopping&&life.beginShutdown(stopping,newOwner)&&!life.stopFailed(stopping)&&!life.canStop()&&!life.canStart());
+  check("V18",life.finished(stopping,newOwner)&&life.canStart()&&!life.canStop()&&!life.stopFailed(stopping));
+  long noOwner=life.requestStart();check("V19",life.requestStopGeneration()==noOwner&&!life.stopFailed(noOwner)&&life.phase()==ReceiverLifecycle.Phase.STOPPED&&life.canStart());
   System.out.println("TOTAL "+count);
  }
 }

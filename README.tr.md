@@ -10,7 +10,7 @@ Android telefondan Android TV'ye dosya gönderin, doğrulanmış medyayı İndir
 
 ![Yerel ağ mimarisi](docs/images/architecture.svg)
 
-> **MIT kaynaklı geliştirme önizlemesi.** V5, telefon uygulamasında aktarım sonucu bildirimini düzeltir; yerel Java, statik kaynak ve Android kaynak/Java derleme kontrollerini geçti. Önceki V4 iç QA derlemesi doğrulandı ve iki gerçek ilk ekran temiz Android 14 emülatöründe görüntülendi. V5 henüz paketlenmedi veya cihazda sınanmadı. Gerçek TV eşleştirme/aktarım, ağ trafiği ve cihaz uyumluluğu henüz doğrulanmadı. Herkese açık APK veya kararlı yayın imza anahtarı yok.
+> **MIT kaynaklı geliştirme önizlemesi.** V6b, alıcının sahipli ve sıralı başlatma/durdurma yaşam döngüsünü, yerelleştirilmiş durum bilgisini ve elle yeniden durdurmayı ekler; V5 aktarım sonucu düzeltmesini korur. 89 yerel Java, 59 statik kaynak ve iki Android derleme kontrolünü geçti. Önceki V4 iç QA derlemesi doğrulandı ve iki gerçek ilk ekran temiz Android 14 emülatöründe görüntülendi. V6b henüz paketlenmedi veya cihazda sınanmadı; gerçek Android hizmet yaşam döngüsü, TV yön tuşları ve TalkBack doğrulanmadı. Gerçek TV eşleştirme/aktarım, ağ trafiği ve cihaz uyumluluğu henüz doğrulanmadı. Herkese açık APK veya kararlı yayın imza anahtarı yok.
 
 ## Uygulamalar
 
@@ -97,10 +97,10 @@ Uyumlu telefon/TV derlemelerini kullanın. Portları İnternete açmayın, yönl
 
 | Kontrol | Son doğrulama |
 |---|---|
-| Yerel davranış testleri | **70/70 başarılı (V5)** |
-| Statik kaynak kontrolleri | **48/48 başarılı (V5)** |
-| Android API 35 kaynak ve Java derlemesi | İki V5 uygulaması başarılı (6/6 adım) |
-| Çevrimdışı iç QA derleme/imza | **37/37 adım başarılı (yalnız V4)**; V5 paketlenmedi |
+| Yerel davranış testleri | **89/89 başarılı (V6b)** |
+| Statik kaynak kontrolleri | **59/59 başarılı (V6b)** |
+| Android API 35 kaynak ve Java derlemesi | İki V6b uygulaması başarılı (6/6 adım) |
+| Çevrimdışı iç QA derleme/imza | **37/37 adım başarılı (yalnız V4)**; V6b paketlenmedi |
 | Önceki temiz Android 14 telefon emülatörü | APK kuruldu, Main açıldı, eşleştirilmemiş kumandalar devre dışı, eksik/geçersiz adres reddedildi |
 | V4 emülatör görüntü doğrulaması | İki tam QA APK kuruldu/açıldı, 1080×1920 ve 1920×1080 gerçek görüntüler; 25/25 adım başarılı |
 | Son sabit-port gerçek TV/aktarım/ağ doğrulaması | Bekliyor; geniş cihaz uyumluluğu iddiası yok |

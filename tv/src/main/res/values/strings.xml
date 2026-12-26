@@ -1,7 +1,7 @@
 <resources>
 <string name="app_name">LumaLAN TV</string>
 <string name="receiver_title">LumaLAN local receiver</string>
-<string name="receiver_local">Local network receiver is running</string>
+<string name="receiver_local">Local receiver service — open for status</string>
 <string name="receiver_start">Start local receiver</string>
 <string name="receiver_stop">Stop receiver</string>
 <string name="receiver_starting">Starting local receiver…</string>
@@ -25,4 +25,8 @@
 <string name="no_pairings">No paired phones.</string>
 <string name="revoke_one_explain">Revoke pairing %1$s? Saved files are not deleted.</string>
 <string name="revoked_one">Pairing revoked.</string>
+<string name="receiver_stopped">Receiver stopped. Select Start local receiver.</string>
+<string name="receiver_stopping">Stopping local receiver…</string>
+<string name="receiver_failed">Receiver could not start or continue. Check that exactly one private Wi-Fi/Ethernet LAN is available and the local ports are free, then tap Start.</string>
+<string name="receiver_stop_failed">Receiver has not fully stopped. Tap Stop receiver again, or wait for shutdown.</string>
 </resources>

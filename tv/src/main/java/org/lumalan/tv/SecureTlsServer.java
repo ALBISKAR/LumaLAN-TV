@@ -24,10 +24,10 @@ final class SecureTlsServer {
         catch(Exception e){try{d.close();}catch(Exception ignored){}if(s!=null)try{s.close();}catch(Exception ignored){}throw e;}
         discovery=d;tls=s;
     }
-    static synchronized SecureTlsServer start(Context c)throws Exception{if(active!=null&&!active.stopped)return active;if(active!=null){active.close();active=null;}SecureTlsServer s=new SecureTlsServer(c);active=s;new Thread(()->s.accept(s.discovery,false),"lan-proof").start();new Thread(()->s.accept(s.tls,true),"lan-tls").start();return s;}
+    static synchronized SecureTlsServer start(Context c)throws Exception{if(active!=null&&!active.stopped){if(active.owner==c)return active;throw new IOException("receiver owner still closing");}if(active!=null){active.close();active=null;}SecureTlsServer s=new SecureTlsServer(c);active=s;new Thread(()->s.accept(s.discovery,false),"lan-proof").start();new Thread(()->s.accept(s.tls,true),"lan-tls").start();return s;}
     static SecureTlsServer current(){SecureTlsServer s=active;return s!=null&&!s.stopped&&s.lan.current(s.app)?s:null;}
     static synchronized void stop(android.app.Service owner){SecureTlsServer s=active;if(s!=null&&s.owner==owner){s.close();active=null;}}
-    synchronized void close(){if(stopped)return;stopped=true;pairing.close();try{discovery.close();}catch(Exception ignored){}try{tls.close();}catch(Exception ignored){}for(Socket peer:peers)try{peer.close();}catch(Exception ignored){}discoveryWorkers.shutdownNow();workers.shutdownNow();SecureQueue.shutdown();if(owner!=null)owner.stopSelf();}
+    synchronized void close(){if(stopped)return;stopped=true;pairing.close();try{discovery.close();}catch(Exception ignored){}try{tls.close();}catch(Exception ignored){}for(Socket peer:peers)try{peer.close();}catch(Exception ignored){}discoveryWorkers.shutdownNow();workers.shutdownNow();SecureQueue.shutdown();if(owner instanceof ReceiverService)((ReceiverService)owner).serverClosed();if(owner!=null)owner.stopSelf();}
     private void accept(ServerSocket server,boolean secure){
         try{while(!stopped&&lan.current(app)){try{Socket peer=server.accept();if(!lan.permits(app,peer)){peer.close();continue;}peers.add(peer);try{(secure?workers:discoveryWorkers).execute(()->handle(peer,secure));}catch(RejectedExecutionException e){peers.remove(peer);peer.close();}}catch(SocketTimeoutException e){}}}catch(Exception ignored){}finally{close();}
     }

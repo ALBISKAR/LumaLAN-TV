@@ -1,7 +1,7 @@
 <resources>
 <string name="app_name">LumaLAN TV</string>
 <string name="receiver_title">مستقبل LumaLAN المحلي</string>
-<string name="receiver_local">مستقبل الشبكة المحلية يعمل</string>
+<string name="receiver_local">خدمة المستقبِل المحلي، افتح التطبيق لمعرفة الحالة</string>
 <string name="receiver_start">تشغيل المستقبل المحلي</string>
 <string name="receiver_stop">إيقاف المستقبل</string>
 <string name="receiver_starting">جارٍ تشغيل المستقبل المحلي…</string>
@@ -25,4 +25,8 @@
 <string name="no_pairings">لا توجد هواتف مقترنة.</string>
 <string name="revoke_one_explain">إلغاء الاقتران %1$s؟ لن تُحذف الملفات المحفوظة.</string>
 <string name="revoked_one">أُلغي الاقتران.</string>
+<string name="receiver_stopped">المستقبِل متوقف. اختر بدء المستقبِل المحلي.</string>
+<string name="receiver_stopping">جارٍ إيقاف المستقبِل المحلي…</string>
+<string name="receiver_failed">تعذّر بدء المستقبِل أو متابعة عمله. تأكد من وجود شبكة Wi-Fi أو Ethernet محلية خاصة واحدة وأن المنافذ المحلية متاحة، ثم اضغط بدء.</string>
+<string name="receiver_stop_failed">لم يتوقف المستقبِل بالكامل. اضغط إيقاف المستقبِل مرة أخرى أو انتظر انتهاء الإيقاف.</string>
 </resources>

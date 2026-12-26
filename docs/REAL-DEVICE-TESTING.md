@@ -14,7 +14,7 @@ Minimum candidate platform: Android phone API 26+ (Android 8), Android TV API 29
 | D08 | Hostile exported intent, unknown/cloud provider, unacceptable MIME: reject before payload/dispatch; explicit action only. |
 | D09 | Supported volume and built-in viewer controls, one dispatch per authorized action. Unsupported third-party control returns an honest result. |
 | D10 | Isolated Wi-Fi/Ethernet positive and wrong-subnet/VPN/cellular/proxy/redirect/pin negative cases. Observe app-attributed network metadata (not user content): no DNS/external traffic/telemetry. Distinguish OS background traffic. |
-| D11 | Receiver started by user, service/notification/timeout and no boot auto-start on modern Android; background display limitation remains honest, verified saved file retained. |
+| D11 | Receiver started by user, service/notification/timeout and no boot auto-start; V6b duplicate/start-stop/stop-retry and late callback lifecycle, neutral notification, localized status and actual TV D-pad/TalkBack. Background display limitation remains honest, verified saved file retained. Pure-state/source tests and API35 compile pass, actual service/device gate remains pending. |
 | D12 | English, Arabic and Turkish; RTL/LTR layout, TalkBack, TV D-pad, explicit accessible feedback. Capture real clean synthetic screenshots with tested version/API; diagrams are not screenshots. |
 | D13 | Public app intentionally does not close or inspect arbitrary apps, grant notification access, execute shell commands or control system power. Do not claim those features. |
 

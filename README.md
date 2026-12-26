@@ -10,7 +10,7 @@ Transfer files to Android TV from an Android phone, save verified media to Downl
 
 ![LumaLAN local-network architecture](docs/images/architecture.svg)
 
-> **Development preview — MIT source.** V5 fixes in-app transfer-result feedback on the phone and passed host, static and Android resource/Java compile checks. The earlier V4 builds passed internal QA build verification and provided the two real initial screens below, captured on a clean Android 14 emulator. V5 has not been packaged or device-tested. Actual physical TV pairing, file transfer, network-egress validation and device compatibility remain pending. Public APK downloads and a stable release signer are not available yet.
+> **Development preview — MIT source.** V6b adds an owner-bound, serialized receiver lifecycle, localized status and manual stop retry; it passed 89 host, 59 static and both Android resource/Java compile checks. It retains the V5 transfer-result feedback fix. The earlier V4 builds passed internal QA build verification and provided the two real initial screens below, captured on a clean Android 14 emulator. V6b has not been packaged or device-tested. Actual Android service lifecycle, D-pad and TalkBack behavior remain unverified. Actual physical TV pairing, file transfer, network-egress validation and device compatibility remain pending. Public APK downloads and a stable release signer are not available yet.
 
 ## Application overview
 
@@ -35,6 +35,7 @@ Actual screenshots captured from the earlier V4 QA APKs on a clean Android 14 em
 
 | Feature | What the candidate does | Verification status |
 |---|---|---|
+| Receiver lifecycle | Serialized start/stop, owner-specific shutdown, meaningful localized status and explicit Stop retry | Host/source verified; actual Android service behavior pending |
 | Pairing | Physical TV fingerprint and eight-digit one-time code; scoped grants; individual revocation | Host/source verified; actual pairing pending |
 | Files | Save selected local files to TV Downloads, preserve safe original filename, collision-safe naming | Host/source verified; actual transfer pending |
 | Show | Save supported photos/videos, verify length and SHA-256 with destination readback, then open the built-in viewer if the receiver screen is visible | Host/source verified; real playback pending |
@@ -97,10 +98,10 @@ Use matching phone and TV builds. Ports are local-only, not exposed to the Inter
 
 | Check | Latest verified result |
 |---|---|
-| Host behavior assertions | **70/70 passed (V5)** |
-| Static source contracts | **48/48 passed (V5)** |
-| Android API 35 resource and Java compile | Both V5 applications passed (6/6 native steps) |
-| Offline internal QA build/signature verification | **37/37 native steps passed (V4 only)**; V5 not packaged |
+| Host behavior assertions | **89/89 passed (V6b)** |
+| Static source contracts | **59/59 passed (V6b)** |
+| Android API 35 resource and Java compile | Both V6b applications passed (6/6 native steps) |
+| Offline internal QA build/signature verification | **37/37 native steps passed (V4 only)**; V6b not packaged |
 | Previous build on clean Android 14 phone emulator | Installed exact QA APK, opened Main, unpaired controls disabled, missing/invalid address rejected |
 | V4 emulator screenshot verification | Both exact QA APKs installed and opened; actual 1080×1920 phone and 1920×1080 receiver captures; 25/25 native steps passed |
 | Current real device matrix | Pending; no actual TV pairing, transfer, device egress or broad compatibility claimed |

@@ -1,7 +1,7 @@
 <resources>
 <string name="app_name">LumaLAN TV</string>
 <string name="receiver_title">LumaLAN yerel alıcı</string>
-<string name="receiver_local">Yerel ağ alıcısı çalışıyor</string>
+<string name="receiver_local">Yerel alıcı hizmeti — durum için açın</string>
 <string name="receiver_start">Yerel alıcıyı başlat</string>
 <string name="receiver_stop">Alıcıyı durdur</string>
 <string name="receiver_starting">Yerel alıcı başlatılıyor…</string>
@@ -25,4 +25,8 @@
 <string name="no_pairings">Eşleştirilmiş telefon yok.</string>
 <string name="revoke_one_explain">%1$s eşleştirmesi iptal edilsin mi? Kaydedilmiş dosyalar silinmez.</string>
 <string name="revoked_one">Eşleştirme iptal edildi.</string>
+<string name="receiver_stopped">Alıcı durduruldu. Yerel alıcıyı başlat seçeneğini kullanın.</string>
+<string name="receiver_stopping">Yerel alıcı durduruluyor…</string>
+<string name="receiver_failed">Alıcı başlatılamadı veya çalışmaya devam edemedi. Tek bir özel Wi-Fi/Ethernet ağı ve boş yerel bağlantı noktaları olduğundan emin olun, ardından Başlat seçeneğine dokunun.</string>
+<string name="receiver_stop_failed">Alıcı tamamen durmadı. Alıcıyı durdur seçeneğine tekrar dokunun veya kapanmasını bekleyin.</string>
 </resources>

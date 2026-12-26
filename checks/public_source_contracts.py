@@ -72,5 +72,20 @@ ck('S36','transferNotice.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGI
 ck('S37','!transferFlow.pending()&&known' in mainPhone and 'if(!transferFlow.begin())return' in mainPhone and 'transferFlow.end();update()' in mainPhone)
 ck('S38','transfer_pending' in mainPhone and 'transfer_notice_until' in mainPhone and 'Math.min(remaining,TransferUiState.TERMINAL_MS)' in mainPhone and 'clearTransferNotice();transferFlow.close()' in mainPhone)
 ck('S39','setResult(RESULT_OK,new Intent().putExtra("transfer_result",result))' in file('ShareActivity') and 'showTransferNotice(data==null?null:data.getStringExtra("transfer_result"),TransferUiState.TERMINAL_MS)' in mainPhone)
+receiver=file('ReceiverService')
+mainTv=[v for k,v in java.items() if k.endswith('/tv/Main.java')][0]
+life=file('ReceiverLifecycle')
+ck('S40','Executors.newSingleThreadExecutor' in receiver and receiver.count('SERIAL.execute(')==2 and 'new Thread(()->SecureTlsServer.stop' not in receiver)
+ck('S41','if(!LIFE.claim(id,this))' in receiver and 'if(!LIFE.mayStart(id,this))return;' in receiver and 'if(!LIFE.ready(id,this))SecureTlsServer.stop(this)' in receiver)
+ck('S42','if(active.owner==c)return active;throw new IOException' in server and 's.owner==owner' in server and 's.close();active=null' in server)
+ck('S43','LIFE.beginShutdown(id,this)' in receiver and 'finally{LIFE.finished(id,this);}' in receiver and 'serverClosed()' in server and 'LIFE.failed(generation,this)' in receiver)
+ck('S44','ReceiverService.requestStart(this);update();' in mainTv and 'ReceiverService.requestStop(this);' in mainTv and 'startForegroundService' not in mainTv and 'START_NOT_STICKY' in receiver)
+ck('S45','!text.contentEquals(status.getText())' in mainTv and 'status.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE)' in mainTv and 'pairButton.setEnabled(ready)' in mainTv)
+ck('S46','startButton.setEnabled(ReceiverService.canStart())' in mainTv and 'stopButton.setEnabled(ReceiverService.canStop())' in mainTv and all('R.string.receiver_'+x in mainTv for x in ('starting','stopping','failed','stopped','ready')))
+ck('S47','id==generation' in life and 'owner==candidate' in life and 'owner=null' in life and 'if(!mayStart(id,candidate))return false' in life)
+ck('S48','long id=LIFE.requestStopGeneration()' in receiver and 'catch(RuntimeException e){LIFE.stopFailed(id);}' in receiver and 'owner==null||shutdownStarted||phase!=Phase.STOPPING' in life)
+ck('S49','shutdownStarted=true' in life and 'phase==Phase.FAILED&&owner!=null&&!shutdownStarted' in life and 'R.string.receiver_stop_failed' in mainTv)
+neutral=['Local receiver service — open for status','خدمة المستقبِل المحلي، افتح التطبيق لمعرفة الحالة','Yerel alıcı hizmeti — durum için açın']
+ck('S50',all(ET.parse(r/'tv/src/main/res'/loc/'strings.xml').getroot().find("string[@name='receiver_local']").text==word for loc,word in zip(('values','values-ar','values-tr'),neutral)))
 print('TOTAL '+str(n))
 
