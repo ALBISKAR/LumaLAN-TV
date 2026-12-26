@@ -1,35 +1,43 @@
-<p align="center"><img src="docs/images/logo.svg" width="116" alt="LumaLAN TV logosu"></p>
+<p align="center"><img src="docs/images/prototype-logo.png" width="116" alt="LumaLAN TV logosu"></p>
 
 # LumaLAN TV
 
 **Telefonunuz. TV'niz. Yerel ağınız.**
 
-Android telefondan Android TV'ye dosya gönderin, doğrulanmış medyayı İndirilenler'e kaydedin ve yerleşik oynatıcı ile medya sesini kumanda edin. Hesap, bulut depolama, İnternet aktarıcısı veya root gerekmez.
+Telefondan kapsamlı TV kumandasını hedefleyen yerel ağ projesi: gezinme, medya, canlı görüntü, USB depolama ve duvar kâğıdı. Mevcut LumaLAN kaynak önizlemesi güvenli yerel dosya/video/fotoğraf aktarımı, doğrulanmış İndirilenler, yerleşik oynatıcı ve Android medya sesi kontrolünü içerir. Daha geniş kumanda özellikleri planlanıyor; henüz mevcut değil. Mevcut önizlemede hesap, bulut, İnternet aktarıcısı veya root gerekmez.
 
 [English](README.md) · [العربية](README.ar.md) · [Kurulum](docs/INSTALL-THREE-LANGUAGES.md) · [Güvenlik](docs/SECURITY.md) · [Derleme](docs/BUILD.md)
 
-![Yerel ağ mimarisi](docs/images/architecture.svg)
+## Telefon kumandası ve gerçek TV — orijinal özel prototip
 
-> **MIT kaynaklı geliştirme önizlemesi.** V6b, alıcının sahipli ve sıralı başlatma/durdurma yaşam döngüsünü, yerelleştirilmiş durum bilgisini ve elle yeniden durdurmayı ekler; V5 aktarım sonucu düzeltmesini korur. 89 yerel Java, 59 statik kaynak ve iki Android derleme kontrolünü geçti. Önceki V4 iç QA derlemesi doğrulandı ve iki gerçek ilk ekran temiz Android 14 emülatöründe görüntülendi. V6b henüz paketlenmedi veya cihazda sınanmadı; gerçek Android hizmet yaşam döngüsü, TV yön tuşları ve TalkBack doğrulanmadı. Gerçek TV eşleştirme/aktarım, ağ trafiği ve cihaz uyumluluğu henüz doğrulanmadı. Herkese açık APK veya kararlı yayın imza anahtarı yok.
-
-## Uygulamalar
-
-| Telefon uygulaması | TV alıcısı |
-|---|---|
-| Yerel dosya seçin; TV kimliğiyle eşleştirin, Dosyalar/Göster modunu seçin ve desteklenen kumanda/widget işlevlerini kullanın. | Alıcıyı başlatın, tek kullanımlık eşleştirme izinlerini verin, doğrulanmış aktarımı kaydedin, medyayı gösterin veya eşleştirmeyi iptal edin. |
+**Sahibinin yayımlanmasını onayladığı orijinal özel TV Remote prototipinin gerçek ekran görüntüleri.** İlk satır telefon kumandasını gerçek TV ana ekranının yanında, alt satır ise medya ve ek kumanda araçlarını gösterir. Bunlar tasarım referansıdır; mevcut açık LumaLAN kaynak önizlemesine ait değildir. Buradaki güç/yeniden başlatma, SmartTube/VLC, sistem gezinmesi, duvar kâğıdı, uzaktan yazma, canlı görüntü ve bellek temizleme işlevleri mevcut açık kaynak önizlemesinde uygulanmamıştır. Üçüncü taraf uygulama işaretleri yalnızca TV üzerindeki uygulamaları tanımlar; ortaklık anlamına gelmez.
 
 <table>
 <tr>
-<td align="center"><strong>Telefon — eşleştirilmemiş ilk ekran</strong></td>
-<td align="center"><strong>TV alıcısı — yatay emülatör önizlemesi</strong></td>
+<td align="center"><strong>Telefon — ana kumanda ve gezinme</strong></td>
+<td align="center"><strong>Gerçek TV — prototip ana ekranı</strong></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/images/screenshots/phone-v4-api34.png" width="270" alt="Telefon — eşleştirilmemiş ilk ekran"></td>
-<td align="center"><img src="docs/images/screenshots/receiver-v4-api34.png" width="540" alt="TV alıcısı — yatay emülatör önizlemesi"></td>
+<td align="center"><img src="docs/images/screenshots/prototype-navigation.png" width="270" alt="Telefon — ana kumanda ve gezinme"><br>Özel prototipte gezinme, güç ve uygulama kısayolları.</td>
+<td align="center"><img src="docs/images/screenshots/prototype-physical-tv.png" width="540" alt="Gerçek TV — prototip ana ekranı"><br>Gerçek TV ana ekranı, özel konum gizlenmiştir.</td>
 </tr>
 </table>
 
-Önceki V4 QA APK’larından temiz Android 14 emülatöründe alınmış gerçek ekran görüntüleri. Alıcı kapalıydı, eşleştirme başlatılmadı. Yatay alıcı önizlemesi **fiziksel Android TV** veya başarılı aktarım kanıtı değildir. [Görüntü ayrıntıları](docs/images/screenshots/README.md).
+<table>
+<tr>
+<td align="center"><strong>Telefon — medya ve metin kumandası</strong></td>
+<td align="center"><strong>Telefon — aktarım araçları ve duvar kâğıdı</strong></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/screenshots/prototype-media.png" width="270" alt="Telefon — medya ve metin kumandası"><br>Özel prototipte ses, oynatma, uzaktan metin ve bağlantı kontrolleri.</td>
+<td align="center"><img src="docs/images/screenshots/prototype-tools.png" width="270" alt="Telefon — aktarım araçları ve duvar kâğıdı"><br>Özel prototipte canlı görüntü, video/dosya/fotoğraf ve duvar kâğıdı seçenekleri.</td>
+</tr>
+</table>
+
+
+![Yerel ağ mimarisi](docs/images/architecture.svg)
+
+> **MIT kaynaklı geliştirme önizlemesi.** V6b, alıcının sahipli ve sıralı başlatma/durdurma yaşam döngüsünü, yerelleştirilmiş durum bilgisini ve elle yeniden durdurmayı ekler; V5 aktarım sonucu düzeltmesini korur. 89 yerel Java, 59 statik kaynak ve iki Android derleme kontrolünü geçti. Önceki V4 iç QA derlemesi doğrulandı ve iki gerçek ilk ekran temiz Android 14 emülatöründe görüntülendi. V6b yalnız alıcı için iç geçici QA paketi 19/19 adımda doğrulandı; V6b cihaz testi tamamlanmadı, telefon QA veya açık APK yok. V7b taşınabilir Java 17 kurulumunu iyileştirir: Windows üzerinde JDK 21 ile Java 17 hedefi kullanılarak dokuz çözümleyici, 89 Java ve 59 statik kontrol çalıştırıldı. Asıl işlem başarılı oldu; dış PowerShell doğrulama sarmalayıcısı daha sonra hata verdi ve bağımsız ham çıktı doğrulaması sonuçları onayladı. Linux üzerinde çalıştırılmadı; gerçek Android hizmet yaşam döngüsü, TV yön tuşları ve TalkBack doğrulanmadı. Gerçek TV eşleştirme/aktarım, ağ trafiği ve cihaz uyumluluğu henüz doğrulanmadı. Herkese açık APK veya kararlı yayın imza anahtarı yok.
 
 ## Özellikler ve sınırlar
 
@@ -93,6 +101,36 @@ Uyumlu telefon/TV derlemelerini kullanın. Portları İnternete açmayın, yönl
 
 [Güvenlik ayrıntıları](docs/SECURITY.md) · [Mimari](docs/ARCHITECTURE.md)
 
+## Kapsamlı TV kumandası yol haritası
+
+| Planlanan grup | Güvenli yaklaşım |
+|---|---|
+| USB / çıkarılabilir medya | TV üzerinde seçilen dosya veya klasöre salt okunur, sınırlı erişim ve yerel oynatma; cihaz desteği doğrulanmalı. |
+| Gezinme ve uygulama kontrolü | Açık onaylı anlamsal gezinme ve desteklenen uygulama/medya API’leri; ham shell veya sınırsız giriş yok. |
+| Canlı görüntü | Yeni fiziksel yakalama onayı, sınırlı kimlik doğrulamalı yerel akış; kayıt ve korumalı içerik atlatma yok. |
+| Duvar kâğıdı | Yerel doğrulanmış görsel ve TV onayı; sistem duvar kâğıdı yalnızca destekleniyorsa. |
+
+Tümü planlanmaktadır ve cihaz/izin uyumluluğuna bağlıdır. Mevcut önizleme henüz tam sistem kumandası değildir.
+
+## Önceki açık kaynak QA ekranları — yalnızca doğrulama
+
+| Telefon uygulaması | TV alıcısı |
+|---|---|
+| Yerel dosya seçin; TV kimliğiyle eşleştirin, Dosyalar/Göster modunu seçin ve desteklenen kumanda/widget işlevlerini kullanın. | Alıcıyı başlatın, tek kullanımlık eşleştirme izinlerini verin, doğrulanmış aktarımı kaydedin, medyayı gösterin veya eşleştirmeyi iptal edin. |
+
+<table>
+<tr>
+<td align="center"><strong>Telefon — eşleştirilmemiş ilk ekran</strong></td>
+<td align="center"><strong>TV alıcısı — yatay emülatör önizlemesi</strong></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/screenshots/phone-v4-api34.png" width="270" alt="Telefon — eşleştirilmemiş ilk ekran"></td>
+<td align="center"><img src="docs/images/screenshots/receiver-v4-api34.png" width="540" alt="TV alıcısı — yatay emülatör önizlemesi"></td>
+</tr>
+</table>
+
+Önceki V4 QA APK’larından temiz Android 14 emülatöründe alınmış gerçek ekran görüntüleri. Alıcı kapalıydı, eşleştirme başlatılmadı. Yatay alıcı önizlemesi **fiziksel Android TV** veya başarılı aktarım kanıtı değildir. [Görüntü ayrıntıları](docs/images/screenshots/README.md).
+
 ## Doğrulanmış geliştirme durumu
 
 | Kontrol | Son doğrulama |
@@ -100,7 +138,7 @@ Uyumlu telefon/TV derlemelerini kullanın. Portları İnternete açmayın, yönl
 | Yerel davranış testleri | **89/89 başarılı (V6b)** |
 | Statik kaynak kontrolleri | **59/59 başarılı (V6b)** |
 | Android API 35 kaynak ve Java derlemesi | İki V6b uygulaması başarılı (6/6 adım) |
-| Çevrimdışı iç QA derleme/imza | **37/37 adım başarılı (yalnız V4)**; V6b paketlenmedi |
+| Çevrimdışı iç QA derleme/imza | **37/37 adım başarılı (V4)**; yalnız V6b alıcı iç QA **19/19**; telefon QA veya açık APK yok |
 | Önceki temiz Android 14 telefon emülatörü | APK kuruldu, Main açıldı, eşleştirilmemiş kumandalar devre dışı, eksik/geçersiz adres reddedildi |
 | V4 emülatör görüntü doğrulaması | İki tam QA APK kuruldu/açıldı, 1080×1920 ve 1920×1080 gerçek görüntüler; 25/25 adım başarılı |
 | Son sabit-port gerçek TV/aktarım/ağ doğrulaması | Bekliyor; geniş cihaz uyumluluğu iddiası yok |

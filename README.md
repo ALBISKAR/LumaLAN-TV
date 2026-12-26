@@ -1,35 +1,43 @@
-<p align="center"><img src="docs/images/logo.svg" width="116" alt="LumaLAN TV logo"></p>
+<p align="center"><img src="docs/images/prototype-logo.png" width="116" alt="LumaLAN TV logo"></p>
 
 # LumaLAN TV
 
 **Your phone. Your TV. Your local network.**
 
-Transfer files to Android TV from an Android phone, save verified media to Downloads, and control the built-in viewer and Android media volume. No account, cloud storage, Internet relay, or root access.
+A local-network TV remote project aiming for comprehensive TV control from your phone: navigation, media, Live View, removable storage and wallpaper. The current LumaLAN source preview implements secure local file/video/photo transfer, verified Downloads, built-in player controls and Android media volume. Broader controls are planned, not yet included. No account, cloud storage, Internet relay, or root access in the current preview.
 
 [العربية](README.ar.md) · [Türkçe](README.tr.md) · [Installation](docs/INSTALL-THREE-LANGUAGES.md) · [Security](docs/SECURITY.md) · [Build](docs/BUILD.md)
 
-![LumaLAN local-network architecture](docs/images/architecture.svg)
+## Phone remote and physical TV — original private prototype
 
-> **Development preview — MIT source.** V6b adds an owner-bound, serialized receiver lifecycle, localized status and manual stop retry; it passed 89 host, 59 static and both Android resource/Java compile checks. It retains the V5 transfer-result feedback fix. The earlier V4 builds passed internal QA build verification and provided the two real initial screens below, captured on a clean Android 14 emulator. V6b has not been packaged or device-tested. Actual Android service lifecycle, D-pad and TalkBack behavior remain unverified. Actual physical TV pairing, file transfer, network-egress validation and device compatibility remain pending. Public APK downloads and a stable release signer are not available yet.
-
-## Application overview
-
-| Phone | TV receiver |
-|---|---|
-| Select local files, pair with a TV displayed identity, choose Files or Show, use supported controls and the quick-control widget. | Start the receiver, approve one-time pairing and access scopes, save verified transfers, optionally display supported media, revoke individual phones. |
+**Real owner-approved screenshots of the original private TV Remote prototype.** The first row shows the phone remote beside the physical TV home screen; the lower row shows media and additional remote tools. These are design references, not screenshots of the current LumaLAN public source preview. Power/restart, SmartTube/VLC, system navigation, wallpaper, remote typing, Live View and memory cleanup shown here are not implemented in the public source preview. Third-party app marks identify the apps on the prototype TV and imply no affiliation.
 
 <table>
 <tr>
-<td align="center"><strong>Phone — unpaired initial screen</strong></td>
-<td align="center"><strong>TV receiver app — landscape emulator preview</strong></td>
+<td align="center"><strong>Phone — main remote and navigation</strong></td>
+<td align="center"><strong>Physical TV — original prototype home</strong></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/images/screenshots/phone-v4-api34.png" width="270" alt="Phone — unpaired initial screen"></td>
-<td align="center"><img src="docs/images/screenshots/receiver-v4-api34.png" width="540" alt="TV receiver app — landscape emulator preview"></td>
+<td align="center"><img src="docs/images/screenshots/prototype-navigation.png" width="270" alt="Phone — main remote and navigation"><br>Navigation, power and app shortcuts in the private prototype.</td>
+<td align="center"><img src="docs/images/screenshots/prototype-physical-tv.png" width="540" alt="Physical TV — original prototype home"><br>Real physical TV home screen; private location redacted.</td>
 </tr>
 </table>
 
-Actual screenshots captured from the earlier V4 QA APKs on a clean Android 14 emulator. Receiver was stopped and pairing was not started. The landscape receiver preview is **not a physical Android TV** or proof of successful transfer. [Capture details](docs/images/screenshots/README.md).
+<table>
+<tr>
+<td align="center"><strong>Phone — media and text controls</strong></td>
+<td align="center"><strong>Phone — transfer tools and wallpaper</strong></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/screenshots/prototype-media.png" width="270" alt="Phone — media and text controls"><br>Volume, playback, remote text and link controls in the prototype.</td>
+<td align="center"><img src="docs/images/screenshots/prototype-tools.png" width="270" alt="Phone — transfer tools and wallpaper"><br>Live View, video/files/photos and wallpaper options in the prototype.</td>
+</tr>
+</table>
+
+
+![LumaLAN local-network architecture](docs/images/architecture.svg)
+
+> **Development preview — MIT source.** V6b adds an owner-bound, serialized receiver lifecycle, localized status and manual stop retry; it passed 89 host, 59 static and both Android resource/Java compile checks. It retains the V5 transfer-result feedback fix. The earlier V4 builds passed internal QA build verification and provided the two real initial screens below, captured on a clean Android 14 emulator. V6b receiver-only internal ephemeral QA was subsequently built and verified (19/19 steps), but no V6b device test completed and no V6b phone QA or public APK exists. V7b improves the portable Java 17 setup: all nine resolver tests and 89 Java/59 static assertions ran on Windows with JDK 21 targeting Java 17. The native results passed; an external PowerShell verification wrapper failed afterward, and independent raw verification confirmed all results. Linux execution remains untested. Actual Android service lifecycle, D-pad and TalkBack behavior remain unverified. Actual physical TV pairing, file transfer, network-egress validation and device compatibility remain pending. Public APK downloads and a stable release signer are not available yet.
 
 ## Features and current boundaries
 
@@ -94,6 +102,36 @@ Use matching phone and TV builds. Ports are local-only, not exposed to the Inter
 
 [Detailed security design and disclosure](docs/SECURITY.md) · [Architecture](docs/ARCHITECTURE.md)
 
+## Roadmap toward full TV control
+
+| Planned group | Safe direction |
+|---|---|
+| USB / removable media | TV-selected file or folder, read-only scoped access and local playback; device support must be verified. |
+| Remote navigation and app control | Explicitly approved semantic navigation and supported app/media APIs; no raw shell or unrestricted input. |
+| Live View | Fresh physical capture consent, bounded local authenticated stream, no recording or protected-content bypass. |
+| Wallpaper | Locally selected verified image and TV approval; system wallpaper only where supported. |
+
+All groups are planned, subject to hardware and permission compatibility. The current preview is not a full-system remote yet.
+
+## Earlier public-source QA screens (verification only)
+
+| Phone | TV receiver |
+|---|---|
+| Select local files, pair with a TV displayed identity, choose Files or Show, use supported controls and the quick-control widget. | Start the receiver, approve one-time pairing and access scopes, save verified transfers, optionally display supported media, revoke individual phones. |
+
+<table>
+<tr>
+<td align="center"><strong>Phone — unpaired initial screen</strong></td>
+<td align="center"><strong>TV receiver app — landscape emulator preview</strong></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/screenshots/phone-v4-api34.png" width="270" alt="Phone — unpaired initial screen"></td>
+<td align="center"><img src="docs/images/screenshots/receiver-v4-api34.png" width="540" alt="TV receiver app — landscape emulator preview"></td>
+</tr>
+</table>
+
+Actual screenshots captured from the earlier V4 QA APKs on a clean Android 14 emulator. Receiver was stopped and pairing was not started. The landscape receiver preview is **not a physical Android TV** or proof of successful transfer. [Capture details](docs/images/screenshots/README.md).
+
 ## Verified development status
 
 | Check | Latest verified result |
@@ -101,7 +139,7 @@ Use matching phone and TV builds. Ports are local-only, not exposed to the Inter
 | Host behavior assertions | **89/89 passed (V6b)** |
 | Static source contracts | **59/59 passed (V6b)** |
 | Android API 35 resource and Java compile | Both V6b applications passed (6/6 native steps) |
-| Offline internal QA build/signature verification | **37/37 native steps passed (V4 only)**; V6b not packaged |
+| Offline internal QA build/signature verification | **37/37 native steps passed (V4)**; V6b receiver-only internal QA **19/19**; no V6b phone QA or public APK |
 | Previous build on clean Android 14 phone emulator | Installed exact QA APK, opened Main, unpaired controls disabled, missing/invalid address rejected |
 | V4 emulator screenshot verification | Both exact QA APKs installed and opened; actual 1080×1920 phone and 1920×1080 receiver captures; 25/25 native steps passed |
 | Current real device matrix | Pending; no actual TV pairing, transfer, device egress or broad compatibility claimed |

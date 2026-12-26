@@ -1,6 +1,10 @@
 # LumaLAN TV installation — English | العربية | Türkçe
 
-**Status:** internal QA APKs were built and signed with an ephemeral test signer; actual device testing remains pending; not a public release or universally verified device. These instructions describe the candidate's actual setup when signed APKs become available. The logo and architecture diagram are original illustrations, not fabricated app screenshots. Actual screenshots will be captured from consented clean test devices.
+**Status:** no public APK downloads or stable release signer. V6b receiver-only internal ephemeral QA was verified; no V6b phone QA or completed device test. Earlier V4 initial-screen captures are real generic Android emulator screenshots, not physical-TV or transfer evidence. The instructions below apply when approved matching APKs become available; minimum API levels are configured limits, not universal device certification. The logo and architecture diagram are illustrations.
+
+**الحالة:** لا توجد حزم APK عامة أو مفتاح إصدار مستقر. حزمة المستقبِل الداخلية المؤقتة V6b متحققة، لكن اختبار الجهاز لم يكتمل ولا توجد حزمة هاتف V6b. صور V4 من محاكي Android حقيقي وليست دليل اختبار تلفاز فعلي أو نقل. التعليمات أدناه عند اعتماد الحزم المتطابقة؛ الحد الأدنى للإصدار لا يثبت توافق كل الأجهزة.
+
+**Durum:** açık APK veya kararlı yayın imzası yok. V6b yalnız alıcı iç geçici QA doğrulandı; telefon QA ve tamamlanmış cihaz testi yok. V4 ilk ekran görüntüleri gerçek genel Android emülatöründen, fiziksel TV/aktarım kanıtı değildir. Aşağıdaki adımlar onaylı eşleşen APK'lar için; minimum API tüm cihazların doğrulandığı anlamına gelmez.
 
 ![Architecture](images/architecture.svg)
 

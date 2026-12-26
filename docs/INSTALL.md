@@ -1,6 +1,6 @@
 # Installation (draft)
 
-The public package IDs and first signed release must be finalized and independently verified before links appear here. Never install an APK received from an unrelated source.
+The configured project package IDs are org.lumalan.tv and org.lumalan.phone. There is no public APK or stable release signer today: only internal ephemeral QA exists, and real Android TV/phone verification remains pending. These steps apply when matching approved signed APKs are available. Never install an APK received from an unrelated source.
 
 1. Download the TV APK and phone APK from the verified project release. Compare SHA-256 with the published checksum manifest.
 2. On Android TV, allow the chosen trusted local file installer to install this APK if needed; disable that installer permission afterward if desired. Open LumaLAN TV normally. Do not enable debugging, grant root, replace HOME or use ADB as part of setup.
