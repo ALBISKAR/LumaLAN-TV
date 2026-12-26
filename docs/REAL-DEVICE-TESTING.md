@@ -10,7 +10,7 @@ Minimum candidate platform: Android phone API 26+ (Android 8), Android TV API 29
 | D04 | Per-phone revoke, no effect on other grants; restart with same identity/address, new physical pairing after address change. |
 | D05 | Selected local file(s): text, binary, zero byte, generated image and silent generated video. Verify source/destination independent SHA-256, exact length, collision-safe original filename, one write and no duplicates. |
 | D06 | Files save only; Show publishes verified Downloads file and displays exact supported URI while receiver screen is visible. First video frame, fullscreen controls and ordered navigation. |
-| D07 | Cancel, incomplete body, digest mismatch, lost ACK, receiver restart; honest status, no duplicate upload/delete of published files; old UI timer never affects new send. |
+| D07 | Cancel, incomplete body, digest mismatch, lost ACK, receiver restart; honest status, no duplicate upload/delete of published files; old UI timer never affects new send; V5 internal transfer returns truthful OK/error/cancel feedback to Main, including recreation and accessible announcement. |
 | D08 | Hostile exported intent, unknown/cloud provider, unacceptable MIME: reject before payload/dispatch; explicit action only. |
 | D09 | Supported volume and built-in viewer controls, one dispatch per authorized action. Unsupported third-party control returns an honest result. |
 | D10 | Isolated Wi-Fi/Ethernet positive and wrong-subnet/VPN/cellular/proxy/redirect/pin negative cases. Observe app-attributed network metadata (not user content): no DNS/external traffic/telemetry. Distinguish OS background traffic. |

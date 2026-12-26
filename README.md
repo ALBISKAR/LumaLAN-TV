@@ -10,7 +10,7 @@ Transfer files to Android TV from an Android phone, save verified media to Downl
 
 ![LumaLAN local-network architecture](docs/images/architecture.svg)
 
-> **Development preview — MIT source.** The latest fixed-port implementation passed source, Android compile and internal QA build verification. Both V4 initial application screens were captured on a clean Android 14 emulator. Actual physical TV pairing, file transfer, network-egress validation and device compatibility remain pending. Public APK downloads and a stable release signer are not available yet.
+> **Development preview — MIT source.** V5 fixes in-app transfer-result feedback on the phone and passed host, static and Android resource/Java compile checks. The earlier V4 builds passed internal QA build verification and provided the two real initial screens below, captured on a clean Android 14 emulator. V5 has not been packaged or device-tested. Actual physical TV pairing, file transfer, network-egress validation and device compatibility remain pending. Public APK downloads and a stable release signer are not available yet.
 
 ## Application overview
 
@@ -29,7 +29,7 @@ Transfer files to Android TV from an Android phone, save verified media to Downl
 </tr>
 </table>
 
-Actual screenshots captured from the latest V4 QA APKs on a clean Android 14 emulator. Receiver was stopped and pairing was not started. The landscape receiver preview is **not a physical Android TV** or proof of successful transfer. [Capture details](docs/images/screenshots/README.md).
+Actual screenshots captured from the earlier V4 QA APKs on a clean Android 14 emulator. Receiver was stopped and pairing was not started. The landscape receiver preview is **not a physical Android TV** or proof of successful transfer. [Capture details](docs/images/screenshots/README.md).
 
 ## Features and current boundaries
 
@@ -97,13 +97,13 @@ Use matching phone and TV builds. Ports are local-only, not exposed to the Inter
 
 | Check | Latest verified result |
 |---|---|
-| Host behavior assertions | **62/62 passed** |
-| Static source contracts | **43/43 passed** |
-| Android API 35 resource and Java compile | Both applications passed |
-| Offline internal QA build/signature verification | **37/37 native steps passed** |
+| Host behavior assertions | **70/70 passed (V5)** |
+| Static source contracts | **48/48 passed (V5)** |
+| Android API 35 resource and Java compile | Both V5 applications passed (6/6 native steps) |
+| Offline internal QA build/signature verification | **37/37 native steps passed (V4 only)**; V5 not packaged |
 | Previous build on clean Android 14 phone emulator | Installed exact QA APK, opened Main, unpaired controls disabled, missing/invalid address rejected |
 | V4 emulator screenshot verification | Both exact QA APKs installed and opened; actual 1080×1920 phone and 1920×1080 receiver captures; 25/25 native steps passed |
-| Current fixed-port real device matrix | Pending; no actual TV pairing, transfer, device egress or broad compatibility claimed |
+| Current real device matrix | Pending; no actual TV pairing, transfer, device egress or broad compatibility claimed |
 | Public release signer / APK downloads | Not available; internal ephemeral QA signatures are not release artifacts |
 
 ### Troubleshooting

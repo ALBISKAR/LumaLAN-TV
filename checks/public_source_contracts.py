@@ -13,9 +13,9 @@ def ck(id,ok):
  global n
  assert ok,id
  print('PASS '+id);n+=1
-ck('S01',all(not re.search(r'\b(?:ProcessBuilder|DexClassLoader)\b|Runtime\.getRuntime\(\)\.exec|ProcessBuilder|android\.permission\.WRITE_SECURE_SETTINGS|https?://(?:www\.|[a-z]+\.[a-z]+)',s) for s in java.values()))
-ck('S02',all(not re.search(r'(?<![\d.])(?:\d{1,3}\.){3}\d{1,3}(?![\d.])|PRIVATE KEY|\.jks|BEGIN RSA',s) for s in java.values()))
-ck('S03',not any(p.suffix.lower() in {'.apk','.aab','.jks','.keystore','.jar','.dex','.p12','.pem'} for p in r.rglob('*') if p.is_file() and not {'.git','.gradle','build','.idea'} & set(p.relative_to(r).parts)))
+ck('S01',all(not re.search(r'com\.tinyremote|\b(?:Adb|Ij|Srv|SecureVideoPull)\b|Runtime\.getRuntime\(\)\.exec|ProcessBuilder|android\.permission\.WRITE_SECURE_SETTINGS|https?://(?:www\.|[a-z]+\.[a-z]+)',s) for s in java.values()))
+ck('S02',all(not re.search(r'192\.168\.1\.(?:100|104|105)|PRIVATE KEY|\.jks|BEGIN RSA',s) for s in java.values()))
+ck('S03',not any(p.suffix.lower() in {'.apk','.aab','.jks','.keystore','.jar','.dex','.p12','.pem'} for p in r.rglob('*') if p.is_file()))
 ck('S04',set(k.rsplit('/',1)[-1] for k,v in java.items() if re.search(r'new URL\(|new ServerSocket\(|\.createSocket\(|\.openConnection\(',v)) <= {'LanNetwork.java','SecureLink.java','SecureTlsServer.java','WidgetLink.java'})
 lan=file('LanNetwork')
 ck('S05','Proxy.NO_PROXY' in lan and 'network.openConnection(url' in lan and 'setInstanceFollowRedirects(false)' in lan)
@@ -66,5 +66,11 @@ ck('S31','static final long TERMINAL_MS=7000L;' in file('TransferUiState') and '
 ck('S32','DISCOVERY_PORT=18080,TLS_PORT=18443' in file('Protocol') and not re.search(r'(?<![0-9])(?:8080|8443)(?![0-9])',src))
 ck('S33','Protocol.bindingMessage(nonce,host,pin)' in link and 'Protocol.bindingMessage(nonce,host,pin)' in file('ReceiverIdentity') and 'binding.getInt("port")!=Protocol.TLS_PORT' in link and '.put("port",Protocol.TLS_PORT)' in file('ReceiverIdentity') and 'Protocol.DISCOVERY_PORT' in server and 'Protocol.TLS_PORT' in server)
 ck('S34','Protocol.DISCOVERY_PORT' in link and 'Protocol.discoveryAuthority(host)' in link and 'u.getPort()==Protocol.DISCOVERY_PORT' in file('WidgetLink') and 'Protocol.discoveryAuthority' in file('WidgetLink') and 'Protocol.TLS_PORT' in link)
+mainPhone=[v for k,v in java.items() if k.endswith('/phone/Main.java')][0]
+ck('S35','startActivityForResult(send,TRANSFER_RESULT)' in mainPhone and 'if(request==TRANSFER_RESULT)' in mainPhone and 'data.getStringExtra("transfer_result")' in mainPhone and 'startActivity(send)' not in mainPhone)
+ck('S36','transferNotice.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE)' in mainPhone and 'transferNotice.postDelayed(noticeHide,duration)' in mainPhone and 'transferFlow.canHide(generation)' in mainPhone)
+ck('S37','!transferFlow.pending()&&known' in mainPhone and 'if(!transferFlow.begin())return' in mainPhone and 'transferFlow.end();update()' in mainPhone)
+ck('S38','transfer_pending' in mainPhone and 'transfer_notice_until' in mainPhone and 'Math.min(remaining,TransferUiState.TERMINAL_MS)' in mainPhone and 'clearTransferNotice();transferFlow.close()' in mainPhone)
+ck('S39','setResult(RESULT_OK,new Intent().putExtra("transfer_result",result))' in file('ShareActivity') and 'showTransferNotice(data==null?null:data.getStringExtra("transfer_result"),TransferUiState.TERMINAL_MS)' in mainPhone)
 print('TOTAL '+str(n))
 

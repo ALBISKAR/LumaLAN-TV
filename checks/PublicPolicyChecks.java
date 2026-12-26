@@ -1,5 +1,6 @@
 package org.lumalan.tv;
 import org.lumalan.net.*;
+import org.lumalan.phone.TransferFlowState;
 import java.util.*;
 import java.util.concurrent.atomic.AtomicLong;
 import java.io.*;
@@ -81,6 +82,14 @@ public final class PublicPolicyChecks {
   TransferLedger only=new TransferLedger(owner,TransferLedger.Mode.FILES,List.of(new TransferLedger.Spec("zero.bin","application/octet-stream",0)),0,10,1);
   check("T08",rejects(()->only.authorizeDisplay(owner,only.id(),1))&&rejects(()->only.tokens(owner,only.id(),10)));
   check("T09",rejects(()->new TransferLedger(owner,TransferLedger.Mode.SHOW_SAVE,List.of(new TransferLedger.Spec("a.apk","application/octet-stream",1)),0,10,1)));
+  TransferFlowState flow=new TransferFlowState();
+  check("U01",flow.begin()&&flow.pending()&&!flow.begin());
+  flow.end();long first=flow.notice();check("U02",!flow.pending()&&flow.canHide(first));
+  long second=flow.notice();check("U03",!flow.canHide(first)&&flow.canHide(second));
+  check("U04",flow.begin()&&!flow.canHide(second)&&!flow.begin());
+  flow.end();long third=flow.notice();flow.clear();check("U05",!flow.canHide(third));
+  flow.restorePending(true);check("U06",flow.pending()&&!flow.begin());flow.end();check("U07",flow.begin());
+  flow.end();long last=flow.notice();flow.close();check("U08",!flow.pending()&&!flow.canHide(last));
   System.out.println("TOTAL "+count);
  }
 }
