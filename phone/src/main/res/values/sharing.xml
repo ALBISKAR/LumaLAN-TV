@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_title">To TV</string>
+    <string name="share_destination">TV: %1$s</string>
+    <string name="share_to_files">To files</string>
+    <string name="share_to_show">To show</string>
+    <string name="share_files_hint">Save the selected files to Downloads on the TV.</string>
+    <string name="share_show_hint">Save photos and videos to Downloads, then show them in the order below.</string>
+    <string name="share_unsupported">To show requires a selection of supported photos and videos only.</string>
+    <string name="share_no_tv">Open LumaLAN TV and connect to your TV, then share again.</string>
+    <string name="share_invalid">Choose up to 30 files with readable access.</string>
+    <string name="share_preparing">Reading the selection…</string>
+    <string name="share_transferring">Sending %1$d of %2$d</string>
+    <string name="share_done_file">Saved as %1$s</string>
+    <string name="share_failed_file">Failed. Check file access, TV storage, and the connection.</string>
+    <string name="share_cancelled">Cancelled. Files already saved stay in Downloads.</string>
+    <string name="share_not_sent">Not sent</string>
+    <string name="share_complete">Sent %1$d of %2$d files.</string>
+    <string name="share_media_ready">Ready to show</string>
+    <string name="share_media_done">Playing on the TV.</string>
+    <string name="share_media_error">The TV could not show this selection.</string>
+    <string name="share_changed">The TV connection changed. Share again to confirm the destination.</string>
+    <string name="share_file_number">File %1$d</string>
+    <string name="share_waiting">Waiting</string>
+    <string name="share_connect">Open LumaLAN TV</string>
+    <string name="share_pair">Enter the code shown on your TV to continue.</string>
+    <string name="share_pair_code">Code shown on the TV</string>
+    <string name="share_pair_error">Could not confirm the TV. Check the TV connection and its pairing code, then share again.</string>
+    <string name="share_retry">Retry connection</string>
+    <string name="share_checking_tv">Checking the selected TV…</string>
+    <string name="share_tv_unreachable">The selected TV did not respond. Check Wi-Fi and try again.</string>
+    <string name="share_tv_update">Update the TV app before using Android sharing.</string>
+    <string name="share_identity_unavailable">Could not verify the paired TV on this network. No files were sent.</string>
+    <string name="share_compare_tv_id">Enter the code only if the TV ID on your television also matches: %1$s</string>
+    <string name="share_save_show_explain">Save photos and videos in Downloads under their original names, then display them.</string>
+    <string name="share_saved_and_shown">Saved %1$d of %2$d in Downloads; display started.</string>
+    <string name="share_saved_count">Saved %1$d of %2$d files in Downloads.</string>
+    <string name="share_bad_video">The copied video is identical to the source, but its media format or data could not be recognized. Try opening it in a compatible local player.</string>
+    <string name="share_play_unconfirmed">Display could not be confirmed. Open the saved file in Downloads using your player.</string>
+    <string name="share_name_review">Phone did not provide a clear original name. Tap the filename to rename, or send unchanged.</string>
+    <string name="share_name_title">Suggested from the media title, not necessarily the original filename. Tap to change.</string>
+    <string name="share_rename_file">Rename %1$s before sending</string>
+    <string name="share_rename_title">Rename file</string>
+    <string name="share_name_invalid">Enter a valid filename.</string>
+    <string name="share_name_manual">Name chosen by you.</string>
+</resources>

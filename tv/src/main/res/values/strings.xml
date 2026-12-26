@@ -1,0 +1,28 @@
+<resources>
+<string name="app_name">LumaLAN TV</string>
+<string name="receiver_title">LumaLAN local receiver</string>
+<string name="receiver_local">Local network receiver is running</string>
+<string name="receiver_start">Start local receiver</string>
+<string name="receiver_stop">Stop receiver</string>
+<string name="receiver_starting">Starting local receiver…</string>
+<string name="receiver_unavailable">Receiver stopped or no single private Wi-Fi/Ethernet LAN.</string>
+<string name="receiver_ready">Receiver ready\nLocal address: %1$s\nTV ID: %2$s</string>
+<string name="scope_files">Save files to Downloads</string>
+<string name="scope_show">Save and display supported media</string>
+<string name="scope_control">Volume and LumaLAN player controls</string>
+<string name="scope_select">Choose at least one permission.</string>
+<string name="pair_open">Open one-time pairing</string>
+<string name="pair_cancel">Cancel pairing</string>
+<string name="pair_code">Approval code: %1$s\nExpires in two minutes.</string>
+<string name="revoke_all">Revoke all paired phones</string>
+<string name="revoke_explain">This revokes all stored access tokens. It does not delete files.</string>
+<string name="revoked">All phone access revoked.</string>
+<string name="show_note">Keep this screen open when you want the TV to show received media. Otherwise the file is saved, but display may not start. No external player or system power guarantee.</string>
+<string name="viewer_previous">Previous</string>
+<string name="viewer_next">Next</string>
+<string name="viewer_failure">Saved file could not be displayed.</string>
+<string name="revoke_one">Revoke a paired phone</string>
+<string name="no_pairings">No paired phones.</string>
+<string name="revoke_one_explain">Revoke pairing %1$s? Saved files are not deleted.</string>
+<string name="revoked_one">Pairing revoked.</string>
+</resources>

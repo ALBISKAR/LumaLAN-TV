@@ -1,0 +1,28 @@
+<resources>
+<string name="app_name">LumaLAN TV</string>
+<string name="receiver_title">LumaLAN yerel alıcı</string>
+<string name="receiver_local">Yerel ağ alıcısı çalışıyor</string>
+<string name="receiver_start">Yerel alıcıyı başlat</string>
+<string name="receiver_stop">Alıcıyı durdur</string>
+<string name="receiver_starting">Yerel alıcı başlatılıyor…</string>
+<string name="receiver_unavailable">Alıcı durdu veya tek bir özel Wi-Fi/Ethernet ağı yok.</string>
+<string name="receiver_ready">Alıcı hazır\nYerel adres: %1$s\nTV kimliği: %2$s</string>
+<string name="scope_files">Dosyaları İndirilenlere kaydet</string>
+<string name="scope_show">Desteklenen medyayı kaydet ve göster</string>
+<string name="scope_control">Ses ve LumaLAN oynatıcı kumandası</string>
+<string name="scope_select">En az bir yetki seçin.</string>
+<string name="pair_open">Tek kullanımlık eşleştirmeyi aç</string>
+<string name="pair_cancel">Eşleştirmeyi iptal et</string>
+<string name="pair_code">Onay kodu: %1$s\nİki dakika sonra sona erer.</string>
+<string name="revoke_all">Tüm eşleştirilmiş telefonları iptal et</string>
+<string name="revoke_explain">Kayıtlı erişim izinleri iptal edilir; dosyalar silinmez.</string>
+<string name="revoked">Tüm telefon erişimi iptal edildi.</string>
+<string name="show_note">Medya göstermek istediğinizde bu ekranı açık tutun. Aksi halde dosya kaydedilir ancak gösterim başlamayabilir. Diğer oynatıcılar veya cihaz gücü için garanti yoktur.</string>
+<string name="viewer_previous">Önceki</string>
+<string name="viewer_next">Sonraki</string>
+<string name="viewer_failure">Kaydedilen dosya gösterilemedi.</string>
+<string name="revoke_one">Bir telefonun eşleştirmesini iptal et</string>
+<string name="no_pairings">Eşleştirilmiş telefon yok.</string>
+<string name="revoke_one_explain">%1$s eşleştirmesi iptal edilsin mi? Kaydedilmiş dosyalar silinmez.</string>
+<string name="revoked_one">Eşleştirme iptal edildi.</string>
+</resources>

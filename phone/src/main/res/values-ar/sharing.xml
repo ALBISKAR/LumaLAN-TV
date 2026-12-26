@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_title">إلى التلفاز</string>
+    <string name="share_destination">التلفاز: %1$s</string>
+    <string name="share_to_files">إلى الملفات</string>
+    <string name="share_to_show">للعرض</string>
+    <string name="share_files_hint">حفظ الملفات المحددة في تنزيلات التلفاز.</string>
+    <string name="share_show_hint">حفظ الصور والفيديو في التنزيلات ثم عرضها بالترتيب أدناه.</string>
+    <string name="share_unsupported">العرض متاح فقط عندما تكون كل الملفات المحددة صوراً أو فيديو مدعوماً.</string>
+    <string name="share_no_tv">افتح تطبيق التحكم واتصل بتلفازك، ثم أعد المشاركة.</string>
+    <string name="share_invalid">اختر حتى 30 ملفاً يمكن قراءتها.</string>
+    <string name="share_preparing">جارٍ قراءة الملفات المحددة…</string>
+    <string name="share_transferring">إرسال الملف %1$d من %2$d</string>
+    <string name="share_done_file">حُفظ باسم %1$s</string>
+    <string name="share_failed_file">تعذّر الإرسال. تحقّق من إمكانية قراءة الملف ومساحة التلفاز والاتصال.</string>
+    <string name="share_cancelled">أُلغي الإرسال. تبقى الملفات المحفوظة في التنزيلات.</string>
+    <string name="share_not_sent">لم يُرسل</string>
+    <string name="share_complete">أُرسل %1$d من %2$d ملفات.</string>
+    <string name="share_media_ready">جاهز للعرض</string>
+    <string name="share_media_done">بدأ العرض على التلفاز.</string>
+    <string name="share_media_error">تعذّر عرض الملفات المحددة على التلفاز.</string>
+    <string name="share_changed">تغيّر اتصال التلفاز. أعد المشاركة لتأكيد الوجهة.</string>
+    <string name="share_file_number">الملف %1$d</string>
+    <string name="share_waiting">بانتظار الإرسال</string>
+    <string name="share_connect">فتح تطبيق التحكم</string>
+    <string name="share_pair">أدخل الرمز الظاهر على التلفاز للمتابعة.</string>
+    <string name="share_pair_code">الرمز الظاهر على التلفاز</string>
+    <string name="share_pair_error">تعذّر تأكيد التلفاز. تحقّق من الاتصال ورمز التلفاز ثم أعد المشاركة.</string>
+    <string name="share_retry">إعادة فحص الاتصال</string>
+    <string name="share_checking_tv">جارٍ التحقق من التلفاز المختار…</string>
+    <string name="share_tv_unreachable">التلفاز المختار لا يستجيب. تحقّق من الواي فاي وأعد المحاولة.</string>
+    <string name="share_tv_update">حدّث تطبيق التلفاز لتفعيل المشاركة من أندرويد.</string>
+    <string name="share_identity_unavailable">تعذّر التحقق من التلفاز المقترن على هذه الشبكة. لم تُرسل أي ملفات.</string>
+    <string name="share_compare_tv_id">أدخل الرمز فقط إذا كان معرّف التلفاز على شاشته مطابقاً: %1$s</string>
+    <string name="share_save_show_explain">حفظ الصور والفيديوهات في التنزيلات بأسمائها الأصلية ثم عرضها.</string>
+    <string name="share_saved_and_shown">تم حفظ %1$d من %2$d في التنزيلات وبدأ العرض.</string>
+    <string name="share_saved_count">تم حفظ %1$d من %2$d ملفات في التنزيلات.</string>
+    <string name="share_bad_video">الفيديو المحفوظ مطابق للمصدر، لكن تعذّر التعرف على صيغته أو بياناته. جرّب فتحه في مشغل محلي متوافق.</string>
+    <string name="share_play_unconfirmed">لم يتأكد العرض. افتح الملف المحفوظ في التنزيلات باستخدام المشغّل.</string>
+    <string name="share_name_review">لم يوفّر الهاتف اسمًا أصليًا واضحًا. اضغط على اسم الملف لتعديله أو أرسله كما هو.</string>
+    <string name="share_name_title">اقتُرح الاسم من عنوان الوسائط، وقد لا يكون اسم الملف الأصلي. اضغط لتعديله.</string>
+    <string name="share_rename_file">تعديل اسم %1$s قبل الإرسال</string>
+    <string name="share_rename_title">تعديل اسم الملف</string>
+    <string name="share_name_invalid">أدخل اسمًا صالحًا.</string>
+    <string name="share_name_manual">الاسم الذي اخترته.</string>
+</resources>

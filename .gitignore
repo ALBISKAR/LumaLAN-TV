@@ -1,0 +1,14 @@
+/.gradle/
+/.gradle-user-home/
+**/build/
+local.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+*.der
+*.pem
+*.p12
+*.log
+*.tmp
+.idea/

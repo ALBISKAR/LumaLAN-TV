@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+<title id="title">LumaLAN TV — local pairing and verified file transfer</title>
+<desc id="desc">A phone and television on the same private Wi-Fi or Ethernet network. One-time physical pairing opens scoped TLS transfer. Files are verified before publication and optional display; no cloud connection.</desc>
+<rect width="1280" height="460" rx="32" fill="#101A30"/>
+<g font-family="Arial, sans-serif">
+<text x="48" y="64" fill="#F2F6FB" font-size="40" font-weight="bold">LumaLAN TV</text>
+<text x="48" y="102" fill="#9CAEC7" font-size="20">Private LAN · same network · no cloud</text>
+<rect x="63" y="145" width="240" height="242" rx="26" fill="#1A2A43" stroke="#E2B64C" stroke-width="2"/>
+<rect x="112" y="171" width="142" height="143" rx="18" fill="#101A30" stroke="#76D7FF" stroke-width="4"/>
+<rect x="126" y="191" width="114" height="91" rx="6" fill="#273E60"/>
+<path d="M148 230h71m-14-15 14 15-14 15" fill="none" stroke="#76D7FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="183" cy="297" r="5" fill="#E2B64C"/>
+<text x="183" y="350" fill="#F2F6FB" font-size="24" text-anchor="middle" font-weight="bold">Android phone</text>
+<text x="183" y="374" fill="#9CAEC7" font-size="18" text-anchor="middle">8+ · selected files</text>
+<rect x="421" y="145" width="438" height="242" rx="26" fill="#1A2A43" stroke="#76D7FF" stroke-width="2"/>
+<path d="M303 246h118m438 0h118" stroke="#76D7FF" stroke-width="5" stroke-linecap="round"/>
+<path d="M406 231l15 15-15 15m556-30 15 15-15 15" stroke="#76D7FF" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M618 180v-8a22 22 0 0 1 44 0v8" stroke="#E2B64C" stroke-width="5" fill="none"/>
+<rect x="611" y="180" width="58" height="48" rx="10" fill="#E2B64C"/>
+<circle cx="640" cy="199" r="6" fill="#101A30"/><path d="M640 205v8" stroke="#101A30" stroke-width="4"/>
+<text x="640" y="267" fill="#F2F6FB" font-size="25" text-anchor="middle" font-weight="bold">One-time verified pairing</text>
+<text x="640" y="298" fill="#9CAEC7" font-size="19" text-anchor="middle">Scoped credentials · pinned TLS</text>
+<text x="640" y="333" fill="#76D7FF" font-size="20" text-anchor="middle" font-weight="bold">SHA-256 + length + readback</text>
+<text x="640" y="357" fill="#9CAEC7" font-size="16" text-anchor="middle">Verify before publishing to Downloads</text>
+<rect x="977" y="145" width="240" height="242" rx="26" fill="#1A2A43" stroke="#E2B64C" stroke-width="2"/>
+<rect x="997" y="184" width="200" height="112" rx="10" fill="#101A30" stroke="#76D7FF" stroke-width="4"/>
+<path d="M1081 214l39 27-39 27z" fill="#E2B64C"/>
+<path d="M1097 296v19m-36 0h72" stroke="#76D7FF" stroke-width="4" stroke-linecap="round"/>
+<text x="1097" y="350" fill="#F2F6FB" font-size="24" text-anchor="middle" font-weight="bold">Android TV</text>
+<text x="1097" y="374" fill="#9CAEC7" font-size="18" text-anchor="middle">10+ · save / show</text>
+<text x="48" y="427" fill="#9CAEC7" font-size="16">Architecture diagram · proposed minimum versions; real device compatibility still under verification.</text>
+</g></svg>

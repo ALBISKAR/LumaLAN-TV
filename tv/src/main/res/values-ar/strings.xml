@@ -1,0 +1,28 @@
+<resources>
+<string name="app_name">LumaLAN TV</string>
+<string name="receiver_title">مستقبل LumaLAN المحلي</string>
+<string name="receiver_local">مستقبل الشبكة المحلية يعمل</string>
+<string name="receiver_start">تشغيل المستقبل المحلي</string>
+<string name="receiver_stop">إيقاف المستقبل</string>
+<string name="receiver_starting">جارٍ تشغيل المستقبل المحلي…</string>
+<string name="receiver_unavailable">المستقبل متوقف أو لا توجد شبكة Wi-Fi/Ethernet محلية واحدة.</string>
+<string name="receiver_ready">المستقبل جاهز\nالعنوان المحلي: %1$s\nمعرّف التلفاز: %2$s</string>
+<string name="scope_files">حفظ الملفات في التنزيلات</string>
+<string name="scope_show">حفظ وعرض الوسائط المدعومة</string>
+<string name="scope_control">التحكم بالصوت ومشغل LumaLAN</string>
+<string name="scope_select">اختر صلاحية واحدة على الأقل.</string>
+<string name="pair_open">فتح الاقتران لمرة واحدة</string>
+<string name="pair_cancel">إلغاء الاقتران</string>
+<string name="pair_code">رمز الموافقة: %1$s\nينتهي بعد دقيقتين.</string>
+<string name="revoke_all">إلغاء اقتران جميع الهواتف</string>
+<string name="revoke_explain">يلغي ذلك صلاحيات الوصول المخزنة، دون حذف الملفات.</string>
+<string name="revoked">أُلغي وصول جميع الهواتف.</string>
+<string name="show_note">أبقِ هذه الشاشة مفتوحة عند طلب عرض الوسائط. وإلا سيُحفظ الملف ولكن قد لا يبدأ العرض. لا ضمان للتحكم بالمشغلات الخارجية أو طاقة الجهاز.</string>
+<string name="viewer_previous">السابق</string>
+<string name="viewer_next">التالي</string>
+<string name="viewer_failure">حُفظ الملف ولكن تعذّر عرضه.</string>
+<string name="revoke_one">إلغاء اقتران هاتف</string>
+<string name="no_pairings">لا توجد هواتف مقترنة.</string>
+<string name="revoke_one_explain">إلغاء الاقتران %1$s؟ لن تُحذف الملفات المحفوظة.</string>
+<string name="revoked_one">أُلغي الاقتران.</string>
+</resources>
